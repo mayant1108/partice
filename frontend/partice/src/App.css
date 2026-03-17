@@ -1,0 +1,77 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.form, .search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:disabled {
+  background: #ccc;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.item div {
+  display: flex;
+  gap: 10px;
+}
+
+.item button:nth-child(1) {
+  background: #28a745;
+}
+
+.item button:nth-child(1):hover {
+  background: #218838;
+}
+
+.item button:nth-child(2) {
+  background: #dc3545;
+}
+
+.item button:nth-child(2):hover {
+  background: #c82333;
+}
